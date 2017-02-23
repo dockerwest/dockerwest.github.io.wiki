@@ -8,7 +8,7 @@
 # Future goals
 
 - additional documentation
-- additional environments
+- additional environments (symfony, Zend Framework)
 - documentation to get from dev to production
     - swarm?
     - kubernetes?
