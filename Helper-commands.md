@@ -1,3 +1,6 @@
+We provide some helper commands to allow you to execute common commands inside docker containers.
+If you are running the environment, these commands are in your PATH and can be executed from everywhere.
+
 ### composer
 Run the [composer](https://getcomposer.org/) command inside the php docker container. 
 The working directory will be the current directory you are executing this command from.
