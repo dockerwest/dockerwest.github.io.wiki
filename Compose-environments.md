@@ -1,7 +1,7 @@
 We currently have two working compose environments:
 
-* Pimcore 
-* Laravel
+* [Pimcore](https://github.com/dockerwest/compose-pimcore)
+* [Laravel](https://github.com/dockerwest/compose-laravel)
 
 The goal of these compose environments, is to provide an easy, one-stop solution to get you started with these frameworks.
 They include a fully configured docker-compose.yml file and some [helper commands](Helper-commands) to let you execute common commands inside docker containers (composer, nodejs, mysql,...) 
