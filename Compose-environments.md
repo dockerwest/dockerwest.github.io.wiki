@@ -4,7 +4,7 @@ We currently have two working compose environments:
 * Laravel
 
 The goal of these compose environments, is to provide an easy, one-stop solution to get you started with these frameworks.
-They include a docker-compose.yml file with all needed images and some helper commands to let you execute common commands in docker containers (composer, nodejs, mysql,...) 
+They include a fully configured docker-compose.yml file and some [helper commands](Helper-commands) to let you execute common commands inside docker containers (composer, nodejs, mysql,...) 
 
 **Docker developer dns**
 
