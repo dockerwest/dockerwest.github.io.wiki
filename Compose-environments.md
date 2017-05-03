@@ -1,6 +1,7 @@
-We currently have two working compose environments:
+We currently have the following working compose environments:
 
-* [Pimcore](https://github.com/dockerwest/compose-pimcore)
+* [Magento 2](https://github.com/dockerwest/compose-magento2)
+* [Pimcore 4 & 5](https://github.com/dockerwest/compose-pimcore)
 * [Laravel](https://github.com/dockerwest/compose-laravel)
 
 The goal of these compose environments, is to provide an easy, one-stop solution to get you started with these frameworks.
